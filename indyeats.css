@@ -1,0 +1,102 @@
+.header {
+    background-color: transparent;
+    color: #000000;
+    width: 100%;
+    height: 50px;
+    border: 0%;
+    padding: 0%;
+    margin: 0%;
+  }
+  
+  .heading {
+    height: 150px;
+    line-height: 120px;
+    text-align: center;
+    font-size: 400%;
+    font-weight: 800;
+  }
+  
+
+  .nav {
+    width: 100%;
+    height: 70px;
+    background-color: #82eefd;
+    z-index: 9;
+  }
+  
+  .nav li a:hover {
+    background-color: #111;
+  }
+  
+  .wrapper {
+    display: flex;
+    flex-direction: row;
+    position: relative;
+    background-color: white;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-content: flex-start;
+  }
+  
+  .article {
+    margin: 10px;
+    width: 1290px;
+    height: 500px;
+    background-color: #3cd7a8;
+    border-radius: 30px;
+  }
+
+  .american {
+    width: 250px;
+    height: 280px;
+    border-radius: 15px;
+    border: 3px solid black;
+    background-image: url(https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTP-BQKHIEOZQAwmrYQnXUs-L39lVuPwYBHQkINwetc8JoKPlCf);
+    background-size: cover;
+    background-position: 50%;
+    position: absolute;
+    top: 150px;
+    left: 50px;
+  }
+  .chinese {
+    width: 250px;
+    height: 280px;
+    border-radius: 15px;
+    border: 3px solid black;
+    background-image: url(https://images.otstatic.com/prod1/29640742/1/large.jpg);
+    background-size: cover;
+    position: absolute;
+    left: 370px;
+    top: 150px;
+  }
+  .greek {
+    width: 250px;
+    height: 280px;
+    border-radius: 15px;
+    border: 3px solid black;
+    background-image: url(https://dynamic-media-cdn.tripadvisor.com/media/photo-o/29/21/95/ee/chicken-skewers.jpg?w=900&h=500&s=1);
+    background-size: cover;
+    position: absolute;
+    background-position: 40%;
+    left: 690px;
+    top: 150px;
+  }
+  .italian {
+    width: 250px;
+    height: 280px;
+    border-radius: 15px;
+    border: 3px solid black;
+    background-image: url(https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ46ShakcENDtp-3ul06HfnJCLpTZmjzvIAG1k8SjlN7OUaQFtE);
+    background-size: cover;
+    position: absolute;
+    left: 1010px;
+    top: 150px;
+  }
+
+.p {
+font-size: large;
+font-weight: bolder;
+position: absolute;
+top: 500px;
+
+}
